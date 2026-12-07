@@ -1,9 +1,9 @@
 {
-  "stream_url": "https://nowhere-ing-zip-bigger.trycloudflare.com/live/index.m3u8",
+  "stream_url": "https://lets-polyester-verse-cet.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "54.8'C",
+  "pi_temp": "55.8'C",
   "pi_voltage": "Undervoltage (0x50005)",
   "stream_active": "active",
-  "last_seen": "2026-12-07 21:11:03"
+  "last_seen": "2026-12-07 21:11:14"
 }
