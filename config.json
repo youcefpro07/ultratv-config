@@ -2,8 +2,8 @@
   "stream_url": "https://strongly-recruitment-accessories-transmit.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "63.4'C",
+  "pi_temp": "62.3'C",
   "pi_voltage": "Undervoltage (0x50000)",
   "stream_active": "active",
-  "last_seen": "2026-12-07 19:40:03"
+  "last_seen": "2026-12-07 19:41:02"
 }
