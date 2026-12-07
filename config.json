@@ -1,9 +1,9 @@
 {
-  "stream_url": "https://nowhere-ing-zip-bigger.trycloudflare.com/live/index.m3u8",
+  "stream_url": "https://video-brings-philosophy-gbp.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "51.5'C",
+  "pi_temp": "52.1'C",
   "pi_voltage": "Undervoltage (0x50005)",
   "stream_active": "active",
-  "last_seen": "2026-12-07 21:14:04"
+  "last_seen": "2026-12-07 21:14:17"
 }
