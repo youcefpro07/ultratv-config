@@ -4,15 +4,15 @@
   "stream_quality": "480p",
   "pi_temp": "71.4'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-08 21:37:02",
+  "last_seen": "2026-12-08 21:37:27",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt",
-  "shell_id": "1796762228702",
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
+  "shell_id": "1796756444661",
   "shell_out": "TEST_SYNC_21:07:28\n",
   "shell_out_id": "1796760448"
 }
