@@ -12,5 +12,6 @@
   "shell_out_id": "",
   "shell_out": "",
   "shell_id": "1796755658245",
-  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt"
+  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt",
+  "quality": "480p"
 }
