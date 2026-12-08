@@ -2,8 +2,8 @@
   "stream_url": "https://promise-publisher-accidents-jennifer.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "59.6'C",
+  "pi_temp": "55.8'C",
   "pi_voltage": "Undervoltage (0x50000)",
   "stream_active": "activating",
-  "last_seen": "2026-12-08 12:09:09"
+  "last_seen": "2026-12-08 12:10:16"
 }
