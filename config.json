@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt",
+  "shell_id": "1796761886454",
   "shell_out": "TEST_SYNC_21:07:28\n",
   "shell_out_id": "1796760448"
 }
