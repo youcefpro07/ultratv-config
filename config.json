@@ -6,13 +6,11 @@
   "pi_voltage": "throttled=0x0",
   "stream_quality": "480p",
   "stream_active": "active",
-  "last_seen": "2026-12-08 19:51:02",
+  "last_seen": "2026-12-08 19:51:19",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "shell_out_id": "",
   "shell_out": "",
   "shell_id": "1796755658245",
-  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt",
-  "command": "reboot_pi",
-  "cmd_id": "1796755864339"
+  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt"
 }
