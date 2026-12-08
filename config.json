@@ -2,8 +2,8 @@
   "stream_url": "https://discussions-lowest-blind-very.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "67.7'C",
+  "pi_temp": "68.8'C",
   "pi_voltage": "Undervoltage (0x50000)",
   "stream_active": "active",
-  "last_seen": "2026-12-08 11:25:15"
+  "last_seen": "2026-12-08 11:26:02"
 }
