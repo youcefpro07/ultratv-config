@@ -2,8 +2,8 @@
   "stream_url": "https://surprised-august-resolve-appointed.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "42.9'C",
+  "pi_temp": "44.5'C",
   "pi_voltage": "Undervoltage (0x50005)",
   "stream_active": "active",
-  "last_seen": "2026-12-08 11:00:02"
+  "last_seen": "2026-12-08 11:01:02"
 }
