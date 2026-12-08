@@ -2,8 +2,8 @@
   "stream_url": "https://spouse-sponsor-era-prev.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "63.4'C",
+  "pi_temp": "64.5'C",
   "pi_voltage": "Undervoltage (0x50000)",
   "stream_active": "active",
-  "last_seen": "2026-12-08 12:16:02"
+  "last_seen": "2026-12-08 12:17:01"
 }
