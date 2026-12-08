@@ -11,6 +11,6 @@
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "shell_out_id": "",
   "shell_out": "",
-  "shell_id": "",
-  "shell_cmd": ""
+  "shell_id": "1796755626830",
+  "shell_cmd": "df -h / && free -m"
 }
