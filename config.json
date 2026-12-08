@@ -14,5 +14,6 @@
   "shell_id": "1796755658245",
   "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt",
   "command": "start_stream",
-  "cmd_id": "1796755671354"
+  "cmd_id": "1796755671354",
+  "quality": "720p"
 }
