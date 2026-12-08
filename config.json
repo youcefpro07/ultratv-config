@@ -11,6 +11,6 @@
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "shell_out_id": "",
   "shell_out": "",
-  "shell_id": "1796755658245",
-  "shell_cmd": "uptime && vcgencmd measure_temp && cat /tmp/stream_quality.txt"
+  "shell_id": "1796756144670",
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager"
 }
