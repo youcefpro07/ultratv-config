@@ -2,10 +2,10 @@
   "stream_url": "https://inspections-responsibilities-playstation-mentor.trycloudflare.com/live/index.m3u8",
   "local_rtsp": "rtsp://192.168.0.220:8554/live",
   "status": "online",
-  "pi_temp": "65.0'C",
+  "pi_temp": "64.5'C",
   "pi_voltage": "throttled=0x0",
   "stream_active": "active",
-  "last_seen": "2026-12-08 14:09:11",
+  "last_seen": "2026-12-08 14:09:25",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts"
 }
