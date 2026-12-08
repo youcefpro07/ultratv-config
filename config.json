@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "date \"+%H:%M:%S\"",
+  "shell_id": "1796761407189",
   "shell_out": "TEST_SYNC_21:07:28\n",
   "shell_out_id": "1796760448"
 }
