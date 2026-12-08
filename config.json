@@ -5,8 +5,8 @@
   "pi_temp": "47.2'C",
   "pi_voltage": "throttled=0x50000",
   "stream_quality": "1080p",
-  "stream_active": "active",
-  "last_seen": "2026-12-08 18:51:02",
+  "stream_active": "",
+  "last_seen": "2026-12-08 18:51:04",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts"
 }
