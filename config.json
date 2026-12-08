@@ -12,5 +12,7 @@
   "shell_out_id": "",
   "shell_out": "",
   "shell_id": "1796756144670",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager"
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
+  "command": "restart_stream",
+  "cmd_id": "1796756167091"
 }
