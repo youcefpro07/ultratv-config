@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "75.8'C",
+  "pi_temp": "76.8'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 20:05:28",
-  "ram_usage": "333 / 921 MB",
+  "last_seen": "2026-12-09 20:05:41",
+  "ram_usage": "330 / 921 MB",
   "ram_percent": "36%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
-  "shell_out": "Dec 09 20:00:28 ultratv python3[13235]: Traceback (most recent call last):\nDec 09 20:00:28 ultratv python3[13235]:   File \"/usr/local/bin/ultratv-xtream.py\", line 306, in <module>\nDec 09 20:00:28 ultratv python3[13235]:     ThreadingHTTPServer((\"0.0.0.0\", 8889), XtreamHandler).serve_forever()\nDec 09 20:00:28 ultratv python3[13235]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nDec 09 20:00:28 ultratv python3[13235]:   File \"/usr/lib/python3.11/socketserver.py\", line 456, in __init__\nDec 09 20:00:28 ultratv python3[13235]:     self.server_bind()\nDec 09 20:00:28 ultratv python3[13235]:   File \"/usr/lib/python3.11/http/server.py\", line 136, in server_bind\nDec 09 20:00:28 ultratv python3[13235]:     socketserver.TCPServer.server_bind(self)\nDec 09 20:00:28 ultratv python3[13235]:   File \"/usr/lib/python3.11/socketserver.py\", line 472, in server_bind\nDec 09 20:00:28 ultratv python3[13235]:     self.socket.bind(self.server_address)\nDec 09 20:00:28 ultratv python3[13235]: OSError: [Errno 98] Address already in use\nDec 09 20:00:28 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 20:00:28 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\nDec 09 20:00:31 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 20:00:31 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "1796756444661"
+  "shell_out": "Dec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6db630] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x65fd20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6bb890] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6a19b0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x683100] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6db640] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x65fd20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6b98b0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x680a80] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6a1e30] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6dbd30] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:36 ultratv ffmpeg[13414]: [mjpeg @ 0x60a4e0] EOI missing, emulating\nDec 09 20:03:56 ultratv ffmpeg[13414]:     Last message repeated 10 times\nDec 09 20:03:56 ultratv ffmpeg[13414]: More than 1000 frames duplicated\nDec 09 20:04:26 ultratv ffmpeg[13414]: [mjpeg @ 0x60a4e0] EOI missing, emulating\n",
+  "shell_out_id": "sh_1796843114289"
 }
