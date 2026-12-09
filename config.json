@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "74.1'C",
+  "pi_temp": "73.1'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 19:49:42",
-  "ram_usage": "295 / 921 MB",
-  "ram_percent": "32%",
+  "last_seen": "2026-12-09 19:49:59",
+  "ram_usage": "289 / 921 MB",
+  "ram_percent": "31%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.5.72:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
-  "shell_out": "Dec 09 19:49:34 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 19:49:34 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 19:49:35 ultratv python3[4462]: Traceback (most recent call last):\nDec 09 19:49:35 ultratv python3[4462]:   File \"/usr/local/bin/ultratv-xtream.py\", line 245, in <module>\nDec 09 19:49:35 ultratv python3[4462]:     ThreadingHTTPServer((\"0.0.0.0\", 8889), XtreamHandler).serve_forever()\nDec 09 19:49:35 ultratv python3[4462]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nDec 09 19:49:35 ultratv python3[4462]:   File \"/usr/lib/python3.11/socketserver.py\", line 456, in __init__\nDec 09 19:49:35 ultratv python3[4462]:     self.server_bind()\nDec 09 19:49:35 ultratv python3[4462]:   File \"/usr/lib/python3.11/http/server.py\", line 136, in server_bind\nDec 09 19:49:35 ultratv python3[4462]:     socketserver.TCPServer.server_bind(self)\nDec 09 19:49:35 ultratv python3[4462]:   File \"/usr/lib/python3.11/socketserver.py\", line 472, in server_bind\nDec 09 19:49:35 ultratv python3[4462]:     self.socket.bind(self.server_address)\nDec 09 19:49:35 ultratv python3[4462]: OSError: [Errno 98] Address already in use\nDec 09 19:49:35 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 19:49:35 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\n",
-  "shell_out_id": "1796756444661"
+  "shell_out": "Dec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x19878e0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x190bfd0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x1967b40] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x194dc60] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x192f3b0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x19878f0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x190bfd0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x1965b60] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x192cd30] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x194e0e0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:38:55 ultratv ffmpeg[28328]: [swscaler @ 0x1902790] [swscaler @ 0x1987fe0] deprecated pixel format used, make sure you did set range correctly\nDec 09 19:39:12 ultratv ffmpeg[28328]: [mjpeg @ 0x18cd4e0] EOI missing, emulating\nDec 09 19:42:15 ultratv ffmpeg[28328]:     Last message repeated 5 times\nDec 09 19:42:15 ultratv ffmpeg[28328]: More than 1000 frames duplicated\nDec 09 19:42:20 ultratv ffmpeg[28328]: [mjpeg @ 0x18cd4e0] EOI missing, emulating\n",
+  "shell_out_id": "sh_1796842167992"
 }
