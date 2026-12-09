@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "ps -eo pid,pcpu,comm --sort=-pcpu | head -n 6",
+  "shell_id": "1796808420171",
   "shell_out": "TEST_SYNC_21:07:28\n",
   "shell_out_id": "1796760448"
 }
