@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "76.8'C",
+  "pi_temp": "75.2'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 20:05:41",
-  "ram_usage": "330 / 921 MB",
-  "ram_percent": "36%",
+  "last_seen": "2026-12-09 20:05:50",
+  "ram_usage": "325 / 921 MB",
+  "ram_percent": "35%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.5.72:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "Dec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6db630] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x65fd20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6bb890] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6a19b0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x683100] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6db640] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x65fd20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6b98b0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x680a80] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6a1e30] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:35 ultratv ffmpeg[13414]: [swscaler @ 0x6564e0] [swscaler @ 0x6dbd30] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:00:36 ultratv ffmpeg[13414]: [mjpeg @ 0x60a4e0] EOI missing, emulating\nDec 09 20:03:56 ultratv ffmpeg[13414]:     Last message repeated 10 times\nDec 09 20:03:56 ultratv ffmpeg[13414]: More than 1000 frames duplicated\nDec 09 20:04:26 ultratv ffmpeg[13414]: [mjpeg @ 0x60a4e0] EOI missing, emulating\n",
-  "shell_out_id": "sh_1796843114289"
+  "shell_out_id": "1796756444661"
 }
