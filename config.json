@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "73.6'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-09 21:10:27",
-  "ram_usage": "328 / 921 MB",
+  "last_seen": "2026-12-09 21:10:38",
+  "ram_usage": "335 / 921 MB",
   "ram_percent": "36%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -18,7 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
   "shell_out": "● stream-manager.service - Adaptive Stream Quality & Resource Manager\n     Loaded: loaded (/etc/systemd/system/stream-manager.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 21:03:46 CET; 6min ago\n   Main PID: 478 (stream-manager.)\n      Tasks: 5 (limit: 2018)\n        CPU: 35.010s\n     CGroup: /system.slice/stream-manager.service\n             ├─ 478 /bin/bash /usr/local/bin/stream-manager.sh\n             ├─5341 timeout 25 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─5342 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─5343 systemctl status stream-manager.service ultratv-xtream.service --no-pager\n             └─5344 head -n 25\n\nDec 09 21:03:46 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 21:09:46 ultratv stream-manager.sh[4776]: SYNC_OK 200\n\n● ultratv-xtream.service - UltraTV Xtream & Client Auth Service\n     Loaded: loaded (/etc/systemd/system/ultratv-xtream.service; enabled; preset: enabled)\n     Active: activating (auto-restart) since Wed 2026-12-09 21:10:25 CET; 470ms ago\n    Process: 5336 ExecStart=/usr/bin/python3 /usr/local/bin/ultratv-xtream.py (code=exited, status=0/SUCCESS)\n   Main PID: 5336 (code=exited, status=0/SUCCESS)\n        CPU: 80ms\n\nDec 09 21:10:25 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\n",
-  "shell_out_id": "sh_1796846946482",
-  "duckdns_domain": "",
-  "duckdns_token": ""
+  "shell_out_id": "sh_1796847015307"
 }
