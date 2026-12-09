@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "65.0'C",
+  "pi_temp": "63.9'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 19:35:41",
-  "ram_usage": "778 / 921 MB",
+  "last_seen": "2026-12-09 19:35:58",
+  "ram_usage": "770 / 921 MB",
   "ram_percent": "84%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "Dec 09 19:32:53 ultratv ffmpeg[26328]:     Last message repeated 10 times\nDec 09 19:32:53 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:32:56 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:33:03 ultratv ffmpeg[26328]:     Last message repeated 2 times\nDec 09 19:33:03 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:33:03 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:34:11 ultratv ffmpeg[26328]:     Last message repeated 27 times\nDec 09 19:34:11 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:34:11 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:34:22 ultratv ffmpeg[26328]:     Last message repeated 4 times\nDec 09 19:34:22 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:34:22 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:35:07 ultratv ffmpeg[26328]:     Last message repeated 18 times\nDec 09 19:35:07 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:35:08 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\n",
-  "shell_out_id": "sh_1796841309878"
+  "shell_out_id": "1796756444661"
 }
