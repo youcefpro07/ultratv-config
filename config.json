@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "systemctl is-active hdmi-stream.service mediamtx.service stream-manager.service && ps -C ffmpeg -o pid,%cpu,%mem,etime",
+  "shell_id": "1796809973087",
   "shell_out": "Dec 09 10:44:16 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 10:44:16 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:44:16 ultratv systemd[1]: stream-manager.service: Consumed 31.059s CPU time.\nDec 09 10:44:16 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:49:58 ultratv stream-manager.sh[21998]: SYNC_OK 200\nDec 09 10:50:08 ultratv stream-manager.sh[22147]: SYNC_OK 200\nDec 09 10:50:19 ultratv stream-manager.sh[22262]: SYNC_OK 200\nDec 09 10:50:29 ultratv stream-manager.sh[22403]: SYNC_OK 200\nDec 09 10:51:42 ultratv stream-manager.sh[23397]: SYNC_OK 200\nDec 09 10:51:53 ultratv stream-manager.sh[23537]: SYNC_OK 200\nDec 09 10:52:19 ultratv systemd[1]: Stopping stream-manager.service - Adaptive Stream Quality & Resource Manager...\nDec 09 10:52:19 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 10:52:19 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:52:19 ultratv systemd[1]: stream-manager.service: Consumed 1min 16.415s CPU time.\nDec 09 10:52:19 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\n",
   "shell_out_id": "1796809961371"
 }
