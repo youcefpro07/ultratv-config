@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "free -h && vcgencmd measure_temp && vcgencmd get_config sdram_freq",
+  "shell_id": "sh_1796841738097",
   "shell_out": "Dec 09 19:32:53 ultratv ffmpeg[26328]:     Last message repeated 10 times\nDec 09 19:32:53 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:32:56 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:33:03 ultratv ffmpeg[26328]:     Last message repeated 2 times\nDec 09 19:33:03 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:33:03 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:34:11 ultratv ffmpeg[26328]:     Last message repeated 27 times\nDec 09 19:34:11 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:34:11 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:34:22 ultratv ffmpeg[26328]:     Last message repeated 4 times\nDec 09 19:34:22 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:34:22 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\nDec 09 19:35:07 ultratv ffmpeg[26328]:     Last message repeated 18 times\nDec 09 19:35:07 ultratv ffmpeg[26328]: [mjpeg @ 0x22204e0] EOI missing, emulating\nDec 09 19:35:08 ultratv ffmpeg[26328]: [alsa @ 0x2220da0] ALSA buffer xrun.\n",
   "shell_out_id": "1796756444661"
 }
