@@ -4,15 +4,15 @@
   "stream_quality": "360p",
   "pi_temp": "67.7'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-09 11:00:02",
+  "last_seen": "2026-12-09 11:00:16",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1796810413208",
-  "shell_out": "Dec 09 10:52:22 ultratv ffmpeg[22896]:     Last message repeated 7 times\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=255/EXCEPTION\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 10:52:22 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (480p).\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Consumed 1min 51.385s CPU time.\nDec 09 10:52:22 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (480p).\nDec 09 10:52:23 ultratv ffmpeg[23999]: Guessed Channel Layout for Input Stream #1.0 : stereo\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x5ddbc0] [swscaler @ 0x5e6e50] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x5ddbc0] [swscaler @ 0x60b6e0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\n",
-  "shell_out_id": "1796756444661"
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
+  "shell_id": "1796756444661",
+  "shell_out": "Dec 09 10:44:16 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:49:58 ultratv stream-manager.sh[21998]: SYNC_OK 200\nDec 09 10:50:08 ultratv stream-manager.sh[22147]: SYNC_OK 200\nDec 09 10:50:19 ultratv stream-manager.sh[22262]: SYNC_OK 200\nDec 09 10:50:29 ultratv stream-manager.sh[22403]: SYNC_OK 200\nDec 09 10:51:42 ultratv stream-manager.sh[23397]: SYNC_OK 200\nDec 09 10:51:53 ultratv stream-manager.sh[23537]: SYNC_OK 200\nDec 09 10:52:19 ultratv systemd[1]: Stopping stream-manager.service - Adaptive Stream Quality & Resource Manager...\nDec 09 10:52:19 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 10:52:19 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:52:19 ultratv systemd[1]: stream-manager.service: Consumed 1min 16.415s CPU time.\nDec 09 10:52:19 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 10:53:00 ultratv stream-manager.sh[24475]: SYNC_OK 200\nDec 09 10:53:20 ultratv stream-manager.sh[24738]: SYNC_OK 200\nDec 09 10:53:30 ultratv stream-manager.sh[24878]: SYNC_OK 200\n",
+  "shell_out_id": "1796810406038"
 }
