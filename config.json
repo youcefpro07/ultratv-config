@@ -2,9 +2,9 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "480p",
-  "pi_temp": "68.2'C",
+  "pi_temp": "68.8'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-09 11:40:30",
+  "last_seen": "2026-12-09 11:40:38",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
@@ -14,5 +14,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "Dec 09 11:39:41 ultratv systemd[1]: Stopping hdmi-stream.service - HDMI Stream (480p)...\nDec 09 11:39:41 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=255/EXCEPTION\nDec 09 11:39:41 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 11:39:41 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (480p).\nDec 09 11:39:41 ultratv systemd[1]: hdmi-stream.service: Consumed 1.569s CPU time.\nDec 09 11:39:41 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (480p).\nDec 09 11:39:43 ultratv ffmpeg[29267]: Guessed Channel Layout for Input Stream #1.0 : stereo\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xba3b10] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xbcf210] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xba3b10] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xbcd3c0] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xba3b10] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xbcdb70] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xba3b10] deprecated pixel format used, make sure you did set range correctly\nDec 09 11:39:43 ultratv ffmpeg[29267]: [swscaler @ 0xb9a680] [swscaler @ 0xbcdf30] deprecated pixel format used, make sure you did set range correctly\n",
-  "shell_out_id": "1796812810538"
+  "shell_out_id": "1796756444661"
 }
