@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "journalctl -u stream-manager.service -n 15 --no-pager",
+  "shell_id": "1796810700113",
   "shell_out": "Dec 09 10:58:24 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=255/EXCEPTION\nDec 09 10:58:24 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 10:58:24 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (360p).\nDec 09 10:58:24 ultratv systemd[1]: hdmi-stream.service: Consumed 5min 989ms CPU time.\nDec 09 10:58:24 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (360p).\nDec 09 10:58:25 ultratv ffmpeg[28881]: Guessed Channel Layout for Input Stream #1.0 : stereo\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe0f5f0] [swscaler @ 0xe18880] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe0f5f0] [swscaler @ 0xe3ad00] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe0f5f0] [swscaler @ 0xe18880] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe0f5f0] [swscaler @ 0xe27330] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe27330] [swscaler @ 0xe38850] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe27330] [swscaler @ 0xe16000] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe27330] [swscaler @ 0xe38850] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:58:25 ultratv ffmpeg[28881]: [swscaler @ 0xe27330] [swscaler @ 0xe16000] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:59:26 ultratv ffmpeg[28881]: [mjpeg @ 0xdcf500] EOI missing, emulating\n",
   "shell_out_id": "1796756444661"
 }
