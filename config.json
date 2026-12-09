@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
+  "shell_id": "1796815743746",
   "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       222Mi       537Mi       4.2Mi       214Mi       699Mi\nSwap:          511Mi          0B       511Mi\n 12:28:55 up 20 min,  2 users,  load average: 4.90, 4.89, 3.64\ntemp=60.1'C\n",
   "shell_out_id": "1796815728433"
 }
