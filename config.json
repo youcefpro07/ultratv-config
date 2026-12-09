@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "76.8'C",
+  "pi_temp": "76.3'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 20:11:09",
-  "ram_usage": "348 / 921 MB",
-  "ram_percent": "38%",
+  "last_seen": "2026-12-09 20:11:20",
+  "ram_usage": "322 / 921 MB",
+  "ram_percent": "35%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.5.72:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "● stream-manager.service - Adaptive Stream Quality & Resource Manager\n     Loaded: loaded (/etc/systemd/system/stream-manager.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 20:00:30 CET; 10min ago\n   Main PID: 13284 (stream-manager.)\n      Tasks: 5 (limit: 2018)\n        CPU: 1min 28.663s\n     CGroup: /system.slice/stream-manager.service\n             ├─13284 /bin/bash /usr/local/bin/stream-manager.sh\n             ├─21458 timeout 25 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─21459 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─21460 systemctl status stream-manager.service ultratv-xtream.service --no-pager\n             └─21461 head -n 25\n\nDec 09 20:00:30 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 20:05:34 ultratv stream-manager.sh[17105]: SYNC_OK 200\nDec 09 20:05:47 ultratv stream-manager.sh[17330]: SYNC_OK 200\n\n● ultratv-xtream.service - UltraTV Xtream & Client Auth Service\n     Loaded: loaded (/etc/systemd/system/ultratv-xtream.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 20:00:31 CET; 10min ago\n   Main PID: 13312 (python3)\n      Tasks: 4 (limit: 2018)\n        CPU: 41.685s\n     CGroup: /system.slice/ultratv-xtream.service\n             ├─13312 /usr/bin/python3 /usr/local/bin/ultratv-xtream.py\n",
-  "shell_out_id": "1796756444661"
+  "shell_out_id": "sh_1796843458837"
 }
