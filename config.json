@@ -1,10 +1,10 @@
 {
   "status": "online",
-  "stream_active": "active",
+  "stream_active": "unknown",
   "stream_quality": "720p",
-  "pi_temp": "58.5'C",
+  "pi_temp": "55.3'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 12:18:39",
+  "last_seen": "2026-12-09 12:18:51",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
@@ -14,5 +14,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "Dec 09 12:18:34 ultratv systemd[1]: hdmi-stream.service: Scheduled restart job, restart counter is at 1.\nDec 09 12:18:34 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (720p).\nDec 09 12:18:34 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (720p).\nDec 09 12:18:35 ultratv ffmpeg[8439]: [video4linux2,v4l2 @ 0x1bc6f00] Cannot open video device /dev/video0: No such file or directory\nDec 09 12:18:35 ultratv ffmpeg[8439]: /dev/video0: No such file or directory\nDec 09 12:18:35 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 12:18:35 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 12:18:36 ultratv systemd[1]: hdmi-stream.service: Scheduled restart job, restart counter is at 2.\nDec 09 12:18:36 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (720p).\nDec 09 12:18:36 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (720p).\nDec 09 12:18:37 ultratv ffmpeg[8444]: [video4linux2,v4l2 @ 0x8a9f00] Cannot open video device /dev/video0: No such file or directory\nDec 09 12:18:37 ultratv ffmpeg[8444]: /dev/video0: No such file or directory\nDec 09 12:18:37 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 12:18:37 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 12:18:37 ultratv systemd[1]: hdmi-stream.service: Consumed 1.068s CPU time.\n",
-  "shell_out_id": "1796815102285"
+  "shell_out_id": "1796756444661"
 }
