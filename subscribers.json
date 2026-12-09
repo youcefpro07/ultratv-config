@@ -1,6 +1,21 @@
 {
   "subscribers": [
     {
+      "id": "sub_1796839967365",
+      "name": "زبون جديد",
+      "type": "xtream",
+      "status": "active",
+      "created_at": "2026-12-09T18:12:47.365Z",
+      "expires_at": 1799431967365,
+      "note": "",
+      "ip": "---",
+      "country": "---",
+      "device": "Demo / Xtream",
+      "last_seen": "---",
+      "username": "test",
+      "password": "123456"
+    },
+    {
       "id": "sub_1796837487193",
       "name": "زبون جديد",
       "type": "xtream",
