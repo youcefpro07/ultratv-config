@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "65.5'C",
+  "pi_temp": "65.0'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-09 21:34:03",
-  "ram_usage": "164 / 921 MB",
-  "ram_percent": "18%",
+  "last_seen": "2026-12-09 21:34:11",
+  "ram_usage": "175 / 921 MB",
+  "ram_percent": "19%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.5.225:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
   "shell_out": "● stream-manager.service - Adaptive Stream Quality & Resource Manager\n     Loaded: loaded (/etc/systemd/system/stream-manager.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 21:33:18 CET; 20s ago\n   Main PID: 479 (stream-manager.)\n      Tasks: 5 (limit: 2018)\n        CPU: 1.660s\n     CGroup: /system.slice/stream-manager.service\n             ├─479 /bin/bash /usr/local/bin/stream-manager.sh\n             ├─777 timeout 25 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─778 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─779 systemctl status stream-manager.service ultratv-xtream.service --no-pager\n             └─780 head -n 25\n\nDec 09 21:33:18 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\n\n● ultratv-xtream.service - UltraTV Xtream & Client Auth Service\n     Loaded: loaded (/etc/systemd/system/ultratv-xtream.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 21:33:26 CET; 12s ago\n   Main PID: 598 (python3)\n      Tasks: 1 (limit: 2018)\n        CPU: 373ms\n     CGroup: /system.slice/ultratv-xtream.service\n             └─598 /usr/bin/python3 /usr/local/bin/ultratv-xtream.py\n\nDec 09 21:33:26 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "sh_1796846946482"
+  "shell_out_id": "sh_1796848407855"
 }
