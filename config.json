@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "sh_1796846946482",
+  "shell_cmd": "systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25",
+  "shell_id": "sh_1796847015307",
   "shell_out": "Dec 09 21:09:30 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:30 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:30 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 09 21:09:33 ultratv systemd[1]: ultratv-xtream.service: Scheduled restart job, restart counter is at 100.\nDec 09 21:09:33 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:33 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:34 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 09 21:09:37 ultratv systemd[1]: ultratv-xtream.service: Scheduled restart job, restart counter is at 101.\nDec 09 21:09:37 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:37 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:37 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 09 21:09:40 ultratv systemd[1]: ultratv-xtream.service: Scheduled restart job, restart counter is at 102.\nDec 09 21:09:40 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:40 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 09 21:09:40 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\n",
   "shell_out_id": "sh_1796846946482"
 }
