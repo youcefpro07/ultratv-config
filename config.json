@@ -2,17 +2,17 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "480p",
-  "pi_temp": "61.2'C",
+  "pi_temp": "62.3'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 12:29:16",
+  "last_seen": "2026-12-09 12:29:26",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1796815760874",
-  "shell_out": "Dec 09 12:18:11 ultratv stream-manager.sh[8051]: SYNC_OK 200\nDec 09 12:18:30 ultratv stream-manager.sh[8321]: SYNC_OK 200\nDec 09 12:18:42 ultratv stream-manager.sh[8485]: SYNC_OK 200\nDec 09 12:19:32 ultratv systemd[1]: Stopping stream-manager.service - Adaptive Stream Quality & Resource Manager...\nDec 09 12:19:32 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 12:19:32 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 12:19:32 ultratv systemd[1]: stream-manager.service: Consumed 58.800s CPU time.\nDec 09 12:19:32 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 12:22:13 ultratv systemd[1]: Stopping stream-manager.service - Adaptive Stream Quality & Resource Manager...\nDec 09 12:22:13 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 12:22:13 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 12:22:13 ultratv systemd[1]: stream-manager.service: Consumed 24.248s CPU time.\nDec 09 12:22:13 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 12:28:49 ultratv stream-manager.sh[16502]: SYNC_OK 200\nDec 09 12:28:59 ultratv stream-manager.sh[16635]: SYNC_OK 200\n",
-  "shell_out_id": "1796756444661"
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
+  "shell_id": "1796756444661",
+  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       232Mi       526Mi       4.2Mi       214Mi       688Mi\nSwap:          511Mi          0B       511Mi\n 12:29:25 up 20 min,  2 users,  load average: 4.98, 4.91, 3.69\ntemp=61.2'C\n",
+  "shell_out_id": "1796815751494"
 }
