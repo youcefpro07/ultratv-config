@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_cmd": "systemctl is-active hdmi-stream.service mediamtx.service stream-manager.service && ps -C ffmpeg -o pid,%cpu,%mem,etime",
+  "shell_id": "1796809990655",
   "shell_out": "active\nactive\nactive\n  PID %CPU %MEM     ELAPSED\n23999  137 11.9       00:34\n",
   "shell_out_id": "1796809973087"
 }
