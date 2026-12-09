@@ -11,8 +11,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u stream-manager.service -n 15 --no-pager",
-  "shell_id": "1796810406038",
+  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
+  "shell_id": "1796810409340",
   "shell_out": "Dec 09 10:52:22 ultratv ffmpeg[22896]:     Last message repeated 7 times\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=255/EXCEPTION\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 10:52:22 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (480p).\nDec 09 10:52:22 ultratv systemd[1]: hdmi-stream.service: Consumed 1min 51.385s CPU time.\nDec 09 10:52:22 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (480p).\nDec 09 10:52:23 ultratv ffmpeg[23999]: Guessed Channel Layout for Input Stream #1.0 : stereo\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x5ddbc0] [swscaler @ 0x5e6e50] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x5ddbc0] [swscaler @ 0x60b6e0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5ddbc0] deprecated pixel format used, make sure you did set range correctly\nDec 09 10:52:23 ultratv ffmpeg[23999]: [swscaler @ 0x61da40] [swscaler @ 0x5fa170] deprecated pixel format used, make sure you did set range correctly\n",
   "shell_out_id": "1796756444661"
 }
