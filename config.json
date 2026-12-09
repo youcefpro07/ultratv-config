@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "64.5'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 19:35:17",
-  "ram_usage": "788 / 921 MB",
+  "last_seen": "2026-12-09 19:35:24",
+  "ram_usage": "791 / 921 MB",
   "ram_percent": "86%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       784Mi        38Mi        11Mi       158Mi       136Mi\nSwap:          511Mi       9.5Mi       502Mi\ntemp=64.5'C\nsdram_freq=450\n",
-  "shell_out_id": "1796756444661"
+  "shell_out_id": "sh_1796841309878"
 }
