@@ -4,7 +4,7 @@
   "stream_quality": "480p",
   "pi_temp": "68.8'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-09 11:40:20",
+  "last_seen": "2026-12-09 11:40:24",
   "stream_url": "http://192.168.0.220:8888/live/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
@@ -14,5 +14,5 @@
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
   "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       189Mi       481Mi       4.6Mi       307Mi       731Mi\nSwap:          511Mi        36Mi       475Mi\n 11:40:19 up  1:38,  1 user,  load average: 4.16, 3.92, 3.93\ntemp=67.7'C\n",
-  "shell_out_id": "1796756444661"
+  "shell_out_id": "1796812810538"
 }
