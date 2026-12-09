@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "77.9'C",
+  "pi_temp": "78.4'C",
   "pi_voltage": "0x20000",
-  "last_seen": "2026-12-09 20:26:02",
-  "ram_usage": "315 / 921 MB",
-  "ram_percent": "34%",
+  "last_seen": "2026-12-09 20:26:06",
+  "ram_usage": "332 / 921 MB",
+  "ram_percent": "36%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.5.72:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
   "shell_id": "1796756444661",
-  "shell_out": "Dec 09 19:38:48 ultratv systemd[1]: stream-manager.service: Consumed 19min 39.585s CPU time.\nDec 09 19:38:48 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 19:42:33 ultratv stream-manager.sh[31134]: SYNC_OK 200\nDec 09 19:49:42 ultratv stream-manager.sh[4488]: SYNC_OK 200\nDec 09 19:58:38 ultratv stream-manager.sh[11627]: SYNC_OK 200\nDec 09 19:58:52 ultratv stream-manager.sh[11841]: SYNC_OK 200\nDec 09 20:00:30 ultratv systemd[1]: Stopping stream-manager.service - Adaptive Stream Quality & Resource Manager...\nDec 09 20:00:30 ultratv systemd[1]: stream-manager.service: Deactivated successfully.\nDec 09 20:00:30 ultratv systemd[1]: Stopped stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 20:00:30 ultratv systemd[1]: stream-manager.service: Consumed 3min 26.342s CPU time.\nDec 09 20:00:30 ultratv systemd[1]: Started stream-manager.service - Adaptive Stream Quality & Resource Manager.\nDec 09 20:05:34 ultratv stream-manager.sh[17105]: SYNC_OK 200\nDec 09 20:05:47 ultratv stream-manager.sh[17330]: SYNC_OK 200\nDec 09 20:11:19 ultratv stream-manager.sh[21464]: SYNC_OK 200\nDec 09 20:11:38 ultratv stream-manager.sh[21669]: SYNC_OK 200\n",
+  "shell_out": "Dec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1de7aa0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1d6c190] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1dc7d00] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1dade20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1d8f570] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1de7ab0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1d6c190] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1dc5d20] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1d8cef0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1dae2a0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:12:43 ultratv ffmpeg[22673]: [swscaler @ 0x1d62950] [swscaler @ 0x1de81a0] deprecated pixel format used, make sure you did set range correctly\nDec 09 20:13:08 ultratv ffmpeg[22673]: [mjpeg @ 0x1d1c4e0] EOI missing, emulating\nDec 09 20:16:04 ultratv ffmpeg[22673]:     Last message repeated 10 times\nDec 09 20:16:04 ultratv ffmpeg[22673]: More than 1000 frames duplicated\nDec 09 20:16:37 ultratv ffmpeg[22673]: [mjpeg @ 0x1d1c4e0] EOI missing, emulating\n",
   "shell_out_id": "1796844344973"
 }
