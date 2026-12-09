@@ -12,7 +12,7 @@
   "command": "",
   "cmd_id": "",
   "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "1796756444661",
+  "shell_id": "1796815092436",
   "shell_out": "Dec 09 12:18:03 ultratv systemd[1]: hdmi-stream.service: Scheduled restart job, restart counter is at 57.\nDec 09 12:18:03 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (480p).\nDec 09 12:18:03 ultratv systemd[1]: hdmi-stream.service: Consumed 1.026s CPU time.\nDec 09 12:18:03 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (480p).\nDec 09 12:18:04 ultratv ffmpeg[8016]: [video4linux2,v4l2 @ 0x1bc5f00] Cannot open video device /dev/video0: No such file or directory\nDec 09 12:18:04 ultratv ffmpeg[8016]: /dev/video0: No such file or directory\nDec 09 12:18:04 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 12:18:04 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\nDec 09 12:18:05 ultratv systemd[1]: hdmi-stream.service: Scheduled restart job, restart counter is at 58.\nDec 09 12:18:05 ultratv systemd[1]: Stopped hdmi-stream.service - HDMI Stream (480p).\nDec 09 12:18:05 ultratv systemd[1]: Started hdmi-stream.service - HDMI Stream (480p).\nDec 09 12:18:06 ultratv ffmpeg[8037]: [video4linux2,v4l2 @ 0x1b97f00] Cannot open video device /dev/video0: No such file or directory\nDec 09 12:18:06 ultratv ffmpeg[8037]: /dev/video0: No such file or directory\nDec 09 12:18:06 ultratv systemd[1]: hdmi-stream.service: Main process exited, code=exited, status=1/FAILURE\nDec 09 12:18:06 ultratv systemd[1]: hdmi-stream.service: Failed with result 'exit-code'.\n",
   "shell_out_id": "1796815074238"
 }
