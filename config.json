@@ -4,9 +4,9 @@
   "stream_quality": "SD",
   "pi_temp": "76.3'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 19:11:56",
-  "ram_usage": "650 / 921 MB",
-  "ram_percent": "71%",
+  "last_seen": "2026-12-12 19:12:02",
+  "ram_usage": "648 / 921 MB",
+  "ram_percent": "70%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.11.20:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
   "shell_out": "Dec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968313712, next:2325333765 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968313825, next:2325335723 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968313825, next:2325335723 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968313939, next:2325337681 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968313939, next:2325337681 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968314177, next:2325339639 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968314177, next:2325339639 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968314213, next:2325341597 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968314213, next:2325341597 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968314315, next:2325343555 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968314315, next:2325343555 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968314425, next:2325345513 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968314425, next:2325345513 invalid dropping st:0\nDec 12 19:11:46 ultratv ffmpeg[591]: DTS 249968314526, next:2325347471 st:0 invalid dropping\nDec 12 19:11:46 ultratv ffmpeg[591]: PTS 249968314526, next:2325347471 invalid dropping st:0\n",
-  "shell_out_id": "sh_1796846946482"
+  "shell_out_id": "sh_1797099110095"
 }
