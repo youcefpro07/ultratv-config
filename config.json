@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "77.4'C",
+  "pi_temp": "76.3'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 21:29:39",
-  "ram_usage": "403 / 921 MB",
-  "ram_percent": "44%",
+  "last_seen": "2026-12-12 21:30:02",
+  "ram_usage": "412 / 921 MB",
+  "ram_percent": "45%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
-  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       392Mi       348Mi       3.4Mi       231Mi       528Mi\nSwap:          511Mi          0B       511Mi\n 21:29:37 up 8 min,  1 user,  load average: 4.31, 3.81, 2.02\ntemp=75.8'C\n",
-  "shell_out_id": "1797107192049"
+  "shell_out": "active\nactive\nactive\nactive\n  PID %CPU %MEM     ELAPSED\n  591  176 27.8       08:06\n",
+  "shell_out_id": "1797107379499"
 }
