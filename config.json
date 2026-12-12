@@ -16,7 +16,7 @@
   "command": "",
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "sh_1797106245162",
+  "shell_id": "sh_1797106439585",
   "shell_out": "-- No entries --\n",
   "shell_out_id": "sh_1797106245162"
 }
