@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u stream-manager.service -n 15 --no-pager",
+  "shell_id": "1797106060086",
   "shell_out": "-- No entries --\n",
   "shell_out_id": "sh_1797105453846"
 }
