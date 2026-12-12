@@ -11,12 +11,14 @@
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
   "channel_name": "ULTRA TV",
-  "xtream_url": "",
+  "xtream_url": "utv07.duckdns.org:8889",
   "quality": "auto",
   "command": "",
   "cmd_id": "",
   "shell_cmd": "",
   "shell_id": "",
   "shell_out": "Dec 12 20:08:16 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 20:08:16 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 20:08:16 ultratv python3[9963]:   File \"/usr/local/bin/ultratv-xtream.py\", line 238\nDec 12 20:08:16 ultratv python3[9963]:     path = \"/var/lib/ultratv/mac_devices.json\"\nDec 12 20:08:16 ultratv python3[9963]: IndentationError: expected an indented block after function definition on line 237\nDec 12 20:08:16 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 12 20:08:16 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\nDec 12 20:08:19 ultratv systemd[1]: ultratv-xtream.service: Scheduled restart job, restart counter is at 481.\nDec 12 20:08:19 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 20:08:19 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 20:08:19 ultratv python3[9990]:   File \"/usr/local/bin/ultratv-xtream.py\", line 238\nDec 12 20:08:19 ultratv python3[9990]:     path = \"/var/lib/ultratv/mac_devices.json\"\nDec 12 20:08:19 ultratv python3[9990]: IndentationError: expected an indented block after function definition on line 237\nDec 12 20:08:19 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 12 20:08:19 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\n",
-  "shell_out_id": "sh_1797102495048"
+  "shell_out_id": "sh_1797102495048",
+  "duckdns_domain": "",
+  "duckdns_token": ""
 }
