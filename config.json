@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "77.9'C",
+  "pi_temp": "76.3'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-12 19:45:10",
-  "ram_usage": "604 / 921 MB",
-  "ram_percent": "66%",
+  "last_seen": "2026-12-12 19:45:30",
+  "ram_usage": "593 / 921 MB",
+  "ram_percent": "64%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "",
   "shell_id": "",
   "shell_out": "Dec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981755646, next:4330214159 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981755670, next:4330216117 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981755670, next:4330216117 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981755694, next:4330218075 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981755694, next:4330218075 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981765874, next:4330220033 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981765874, next:4330220033 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981765956, next:4330221991 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981765956, next:4330221991 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981765982, next:4330223949 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981765982, next:4330223949 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981766006, next:4330225907 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981766006, next:4330225907 invalid dropping st:0\nDec 12 19:45:08 ultratv ffmpeg[591]: DTS 251981766029, next:4330227865 st:0 invalid dropping\nDec 12 19:45:08 ultratv ffmpeg[591]: PTS 251981766029, next:4330227865 invalid dropping st:0\n",
-  "shell_out_id": "sh_1797100518225"
+  "shell_out_id": "sh_1797101100389"
 }
