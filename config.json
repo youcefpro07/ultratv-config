@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "76.8'C",
+  "pi_temp": "76.3'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 19:10:47",
-  "ram_usage": "638 / 921 MB",
+  "last_seen": "2026-12-12 19:10:55",
+  "ram_usage": "631 / 921 MB",
   "ram_percent": "69%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
   "shell_out": "Dec 12 19:09:37 ultratv python3[18917]: [19:09:37] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id= HTTP/1.1\" 200 -\nDec 12 19:09:39 ultratv python3[18917]: [19:09:39] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id= HTTP/1.1\" 200 -\nDec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_categories HTTP/1.1\" 200 -\nDec 12 19:10:15 ultratv python3[18917]: [19:10:15] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:10:21 ultratv python3[18917]: [19:10:21] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:10:25 ultratv python3[18917]: [19:10:25] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=1 HTTP/1.1\" 200 -\nDec 12 19:10:25 ultratv python3[18917]: [19:10:25] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:27 ultratv python3[18917]: [19:10:27] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:38 ultratv python3[18917]: [19:10:38] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\n",
-  "shell_out_id": "sh_1796846946482"
+  "shell_out_id": "sh_1797099039341"
 }
