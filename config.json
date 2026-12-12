@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "74.1'C",
+  "pi_temp": "73.6'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 18:55:36",
-  "ram_usage": "382 / 921 MB",
+  "last_seen": "2026-12-12 18:55:46",
+  "ram_usage": "376 / 921 MB",
   "ram_percent": "41%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
-  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       370Mi       324Mi        17Mi       292Mi       551Mi\nSwap:          511Mi          0B       511Mi\ntemp=73.6'C\nsdram_freq=450\n",
-  "shell_out_id": "sh_1796846946482"
+  "shell_out": "Dec 12 18:54:57 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 18:54:57 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 18:54:57 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 18:54:57 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
+  "shell_out_id": "sh_1797098120928"
 }
