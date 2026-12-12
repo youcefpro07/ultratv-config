@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1797107373922",
+  "shell_cmd": "systemctl is-active hdmi-stream.service mediamtx.service stream-manager.service ultratv-xtream.service && ps -C ffmpeg -o pid,%cpu,%mem,etime",
+  "shell_id": "1797107379499",
   "shell_out": "Dec 12 21:21:33 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
   "shell_out_id": "1797107192049"
 }
