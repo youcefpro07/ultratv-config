@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
+  "shell_id": "sh_1797102835131",
   "shell_out": "bash: line 1: Server: command not found\n",
   "shell_out_id": "sh_1797102684502"
 }
