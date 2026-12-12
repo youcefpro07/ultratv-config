@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
+  "shell_id": "sh_1797100518225",
   "shell_out": "Dec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079283988, next:3436044509 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284017, next:3436046467 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284017, next:3436046467 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284045, next:3436048425 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284045, next:3436048425 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284076, next:3436050383 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284076, next:3436050383 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284103, next:3436052341 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284103, next:3436052341 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284130, next:3436054299 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284130, next:3436054299 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284160, next:3436056257 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284160, next:3436056257 invalid dropping st:0\nDec 12 19:30:17 ultratv ffmpeg[591]: DTS 251079284188, next:3436058215 st:0 invalid dropping\nDec 12 19:30:17 ultratv ffmpeg[591]: PTS 251079284188, next:3436058215 invalid dropping st:0\n",
   "shell_out_id": "sh_1797100216720"
 }
