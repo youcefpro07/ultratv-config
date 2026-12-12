@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "76.8'C",
+  "pi_temp": "77.4'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 19:12:07",
-  "ram_usage": "658 / 921 MB",
-  "ram_percent": "71%",
+  "last_seen": "2026-12-12 19:12:18",
+  "ram_usage": "641 / 921 MB",
+  "ram_percent": "70%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.11.20:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
   "shell_out": "Dec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:10:13 ultratv python3[18917]: [19:10:13] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_categories HTTP/1.1\" 200 -\nDec 12 19:10:15 ultratv python3[18917]: [19:10:15] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:10:21 ultratv python3[18917]: [19:10:21] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:10:25 ultratv python3[18917]: [19:10:25] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=1 HTTP/1.1\" 200 -\nDec 12 19:10:25 ultratv python3[18917]: [19:10:25] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:27 ultratv python3[18917]: [19:10:27] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:38 ultratv python3[18917]: [19:10:38] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:55 ultratv python3[18917]: [19:10:55] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:10:56 ultratv python3[18917]: [19:10:56] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:11:42 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 19:11:42 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 19:11:42 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:11:42 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "sh_1797099110095"
+  "shell_out_id": "sh_1796846946482"
 }
