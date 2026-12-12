@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "77.4'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-12 19:44:55",
-  "ram_usage": "595 / 921 MB",
+  "last_seen": "2026-12-12 19:45:02",
+  "ram_usage": "603 / 921 MB",
   "ram_percent": "65%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u hdmi-stream.service -n 15 --no-pager",
-  "shell_id": "sh_1797101100389",
+  "shell_cmd": "",
+  "shell_id": "",
   "shell_out": "Dec 12 19:33:47 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:33:47 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:34:04 ultratv python3[16190]: [19:34:04] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:34:05 ultratv python3[16190]: [19:34:05] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:34:05 ultratv python3[16190]: [19:34:05] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_categories HTTP/1.1\" 200 -\nDec 12 19:34:05 ultratv python3[16190]: [19:34:05] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:34:09 ultratv python3[16190]: [19:34:09] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=1 HTTP/1.1\" 200 -\nDec 12 19:34:09 ultratv python3[16190]: [19:34:09] 154.242.21.65 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 200 -\nDec 12 19:35:14 ultratv python3[16190]: [19:35:14] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:35:15 ultratv python3[16190]: [19:35:15] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678 HTTP/1.1\" 200 -\nDec 12 19:35:15 ultratv python3[16190]: [19:35:15] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_categories HTTP/1.1\" 200 -\nDec 12 19:35:15 ultratv python3[16190]: [19:35:15] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:35:22 ultratv python3[16190]: [19:35:22] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:35:25 ultratv python3[16190]: [19:35:25] 154.242.21.65 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=1 HTTP/1.1\" 200 -\nDec 12 19:35:25 ultratv python3[16190]: [19:35:25] 154.242.21.65 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 200 -\n",
   "shell_out_id": "sh_1797100518225"
 }
