@@ -1,3 +1,17 @@
 {
-  "subscribers": []
+  "subscribers": [
+    {
+      "id": "sub_1797107267564",
+      "name": "زبون جديد",
+      "type": "xtream",
+      "active": true,
+      "status": "active",
+      "days": 30,
+      "exp_date": "2027-01-11",
+      "created_at": "2026-12-12",
+      "note": "",
+      "username": "ultra1",
+      "password": "123456"
+    }
+  ]
 }
