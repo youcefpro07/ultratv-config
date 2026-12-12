@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "1797107192049",
+  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
+  "shell_id": "1797107371268",
   "shell_out": "Dec 12 21:21:33 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
   "shell_out_id": "1797107192049"
 }
