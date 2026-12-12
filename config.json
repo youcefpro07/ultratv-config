@@ -4,9 +4,9 @@
   "stream_quality": "SD",
   "pi_temp": "77.4'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 19:15:30",
-  "ram_usage": "641 / 921 MB",
-  "ram_percent": "70%",
+  "last_seen": "2026-12-12 19:15:45",
+  "ram_usage": "639 / 921 MB",
+  "ram_percent": "69%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.11.20:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -16,7 +16,7 @@
   "command": "",
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "sh_1797099336780",
-  "shell_out": "Dec 12 19:12:56 ultratv python3[31648]: [19:12:56] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_categories HTTP/1.1\" 200 -\nDec 12 19:12:56 ultratv python3[31648]: [19:12:56] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=2 HTTP/1.1\" 200 -\nDec 12 19:13:04 ultratv python3[31648]: [19:13:04] 154.242.11.20 - \"GET /player_api.php?username=ultra1&password=12345678&action=get_live_streams&category_id=1 HTTP/1.1\" 200 -\nDec 12 19:13:05 ultratv python3[31648]: [19:13:05] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:13:19 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 19:13:19 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 19:13:19 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:13:19 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:13:24 ultratv python3[491]: [19:13:24] 127.0.0.1 - \"GET /live/ultra1/12345678/1001.m3u8 HTTP/1.1\" 401 -\nDec 12 19:13:38 ultratv python3[491]: [19:13:38] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:13:39 ultratv python3[491]: [19:13:39] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:13:58 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 19:13:58 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 19:13:58 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:13:58 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
+  "shell_id": "sh_1796846946482",
+  "shell_out": "Dec 12 19:13:58 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 19:13:58 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 19:13:58 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:13:58 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 19:15:29 ultratv python3[1053]: [19:15:29] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:15:34 ultratv python3[1053]: [19:15:34] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:15:42 ultratv python3[1053]: [19:15:42] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\nDec 12 19:15:42 ultratv python3[1053]: [19:15:42] 154.242.11.20 - \"GET /live/ultra1/12345678/1001.ts HTTP/1.1\" 401 -\n",
   "shell_out_id": "sh_1796846946482"
 }
