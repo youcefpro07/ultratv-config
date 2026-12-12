@@ -16,7 +16,7 @@
   "command": "",
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "1797107192049",
+  "shell_id": "1797107404015",
   "shell_out": "active\nactive\nactive\nactive\n  PID %CPU %MEM     ELAPSED\n  591  176 27.8       08:06\n",
   "shell_out_id": "1797107379499"
 }
