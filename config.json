@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "75.2'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-12 19:02:42",
-  "ram_usage": "552 / 921 MB",
+  "last_seen": "2026-12-12 19:02:58",
+  "ram_usage": "553 / 921 MB",
   "ram_percent": "60%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "sh_1796846946482",
-  "shell_out": "● stream-manager.service - Adaptive Stream Quality & Resource Manager\n     Loaded: loaded (/etc/systemd/system/stream-manager.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-12-09 21:45:14 CET; 2 days ago\n   Main PID: 477 (stream-manager.)\n      Tasks: 5 (limit: 2018)\n        CPU: 4min 35.854s\n     CGroup: /system.slice/stream-manager.service\n             ├─  477 /bin/bash /usr/local/bin/stream-manager.sh\n             ├─24764 timeout 25 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─24765 bash -c \"systemctl status stream-manager.service ultratv-xtream.service --no-pager | head -n 25\"\n             ├─24766 systemctl status stream-manager.service ultratv-xtream.service --no-pager\n             └─24767 head -n 25\n\nDec 12 19:02:12 ultratv stream-manager.sh[24332]: SYNC_OK 200\nDec 12 19:02:22 ultratv stream-manager.sh[24476]: SYNC_OK 200\nNotice: journal has been rotated since unit was started, output may be incomplete.\n\n● ultratv-xtream.service - UltraTV Xtream & Client Auth Service\n     Loaded: loaded (/etc/systemd/system/ultratv-xtream.service; enabled; preset: enabled)\n     Active: active (running) since Sat 2026-12-12 18:54:57 CET; 7min ago\n   Main PID: 18917 (python3)\n      Tasks: 1 (limit: 2018)\n        CPU: 624ms\n     CGroup: /system.slice/ultratv-xtream.service\n             └─18917 /usr/bin/python3 /usr/local/bin/ultratv-xtream.py\n",
-  "shell_out_id": "sh_1796846946482"
+  "shell_out": "-- No entries --\n",
+  "shell_out_id": "sh_1797098552396"
 }
