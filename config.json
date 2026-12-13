@@ -4,9 +4,9 @@
   "stream_quality": "SD",
   "pi_temp": "67.7'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-13 11:34:40",
-  "ram_usage": "433 / 921 MB",
-  "ram_percent": "47%",
+  "last_seen": "2026-12-13 11:34:53",
+  "ram_usage": "455 / 921 MB",
+  "ram_percent": "49%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -16,7 +16,7 @@
   "command": "",
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "sh_1797158087597",
-  "shell_out": "Dec 12 21:32:00 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:32:00 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:34:27 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 21:34:27 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 21:34:27 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:34:27 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:37:02 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 21:37:02 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 21:37:02 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:37:02 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:38:52 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 12 21:38:52 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 12 21:38:52 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 12 21:38:52 ultratv systemd[1]: ultratv-xtream.service: Consumed 2.402s CPU time.\nDec 12 21:38:52 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
+  "shell_id": "1797107192049",
+  "shell_out": "Dec 12 21:43:29 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
   "shell_out_id": "1797107192049"
 }
