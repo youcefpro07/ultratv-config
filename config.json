@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "start_stream",
   "cmd_id": "1797183590204",
-  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "1797107192049",
+  "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
+  "shell_id": "1797184216655",
   "shell_out": "-- No entries --\n",
   "shell_out_id": "1797107192049"
 }
