@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "78.4'C",
   "pi_voltage": "0x70000",
-  "last_seen": "2026-12-13 18:30:52",
-  "ram_usage": "671 / 921 MB",
+  "last_seen": "2026-12-13 18:31:03",
+  "ram_usage": "669 / 921 MB",
   "ram_percent": "73%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
-  "shell_out": "Dec 13 17:46:10 ultratv systemd[1]: Started mediamtx.service - MediaMTX Streaming Server.\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF MediaMTX v1.9.3\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF configuration loaded from /etc/mediamtx/mediamtx.yml\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF [RTMP] listener opened on :1935\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF [HLS] listener opened on :8888\nDec 13 17:46:10 ultratv mediamtx[12816]: 2026/12/13 17:46:10 INF [SRT] listener opened on :8890 (UDP)\nDec 13 17:46:11 ultratv mediamtx[12816]: 2026/12/13 17:46:11 INF [RTSP] [conn 127.0.0.1:56710] opened\nDec 13 17:46:11 ultratv mediamtx[12816]: 2026/12/13 17:46:11 INF [RTSP] [session 1ee45a3a] created by 127.0.0.1:56710\nDec 13 17:46:11 ultratv mediamtx[12816]: 2026/12/13 17:46:11 INF [RTSP] [session 1ee45a3a] is publishing to path 'utv_2bb6bdb913c7', 2 tracks (H264, MPEG-4 Audio)\nDec 13 17:47:02 ultratv mediamtx[12816]: 2026/12/13 17:47:02 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 127.0.0.1:57698)\nDec 13 17:47:02 ultratv mediamtx[12816]: 2026/12/13 17:47:02 INF [HLS] [muxer utv_2bb6bdb913c7] is converting into HLS, 2 tracks (H264, MPEG-4 Audio)\nDec 13 17:48:02 ultratv mediamtx[12816]: 2026/12/13 17:48:02 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: not used anymore\nDec 13 17:54:48 ultratv mediamtx[12816]: 2026/12/13 17:54:48 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:54152)\nDec 13 17:54:48 ultratv mediamtx[12816]: 2026/12/13 17:54:48 INF [HLS] [muxer utv_2bb6bdb913c7] is converting into HLS, 2 tracks (H264, MPEG-4 Audio)\n",
-  "shell_out_id": "1797107192049"
+  "shell_out": "Dec 13 16:03:11 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 16:03:11 ultratv python3[26324]: Traceback (most recent call last):\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/local/bin/ultratv-xtream.py\", line 394, in <module>\nDec 13 16:03:11 ultratv python3[26324]:     srv = ThreadingHTTPServer((\"0.0.0.0\", XTREAM_PORT), H)\nDec 13 16:03:11 ultratv python3[26324]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/socketserver.py\", line 456, in __init__\nDec 13 16:03:11 ultratv python3[26324]:     self.server_bind()\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/http/server.py\", line 136, in server_bind\nDec 13 16:03:11 ultratv python3[26324]:     socketserver.TCPServer.server_bind(self)\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/socketserver.py\", line 472, in server_bind\nDec 13 16:03:11 ultratv python3[26324]:     self.socket.bind(self.server_address)\nDec 13 16:03:11 ultratv python3[26324]: OSError: [Errno 98] Address already in use\nDec 13 16:03:13 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 13 16:03:13 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\nDec 13 16:03:13 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
+  "shell_out_id": "1797183041886"
 }
