@@ -4,8 +4,8 @@
   "stream_quality": "SD",
   "pi_temp": "75.2'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-13 12:14:20",
-  "ram_usage": "501 / 921 MB",
+  "last_seen": "2026-12-13 12:14:23",
+  "ram_usage": "496 / 921 MB",
   "ram_percent": "54%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
-  "shell_out": "",
+  "shell_out": "TOTAL: 301 | CH1: UltraTV Channel 1 | CH2: AR: National 1 SD\n",
   "shell_out_id": "1797107192049"
 }
