@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
-  "shell_id": "1797107192049",
+  "shell_cmd": "curl -s \"http://127.0.0.1:8889/player_api.php?username=ultra1&password=123456&action=get_live_streams\" | python3 -c \"import sys, json; d=json.load(sys.stdin); print('TOTAL:', len(d), '| CH1:', d[0]['name'], '| CH2:', d[1]['name'] if len(d)>1 else 'NONE')\"",
+  "shell_id": "1797160449916",
   "shell_out": "Dec 13 12:09:26 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:09:27 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:09:27 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:09:27 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:09:27 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:34 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:11:34 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:11:34 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:34 ultratv systemd[1]: ultratv-xtream.service: Consumed 9.114s CPU time.\nDec 13 12:11:34 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:55 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:11:55 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:11:55 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:55 ultratv systemd[1]: ultratv-xtream.service: Consumed 2.391s CPU time.\nDec 13 12:11:55 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
   "shell_out_id": "1797107192049"
 }
