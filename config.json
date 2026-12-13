@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "77.4'C",
+  "pi_temp": "77.9'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-13 18:50:20",
-  "ram_usage": "447 / 921 MB",
+  "last_seen": "2026-12-13 18:50:23",
+  "ram_usage": "454 / 921 MB",
   "ram_percent": "49%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "1797183590204",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
-  "shell_out": "-- No entries --\n",
+  "shell_out": "Dec 13 18:42:04 ultratv mediamtx[475]: 2026/12/13 18:42:04 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:58683)\nDec 13 18:42:04 ultratv mediamtx[475]: 2026/12/13 18:42:04 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: no one is publishing to path 'utv_2bb6bdb913c7'\nDec 13 18:42:05 ultratv mediamtx[475]: 2026/12/13 18:42:05 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 192.168.0.2:63385)\nDec 13 18:42:05 ultratv mediamtx[475]: 2026/12/13 18:42:05 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: no one is publishing to path 'utv_2bb6bdb913c7'\nDec 13 18:42:06 ultratv mediamtx[475]: 2026/12/13 18:42:06 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:58683)\nDec 13 18:42:06 ultratv mediamtx[475]: 2026/12/13 18:42:06 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: no one is publishing to path 'utv_2bb6bdb913c7'\nDec 13 18:42:08 ultratv mediamtx[475]: 2026/12/13 18:42:08 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:58683)\nDec 13 18:42:08 ultratv mediamtx[475]: 2026/12/13 18:42:08 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: no one is publishing to path 'utv_2bb6bdb913c7'\nDec 13 18:42:10 ultratv mediamtx[475]: 2026/12/13 18:42:10 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:58683)\nDec 13 18:42:10 ultratv mediamtx[475]: 2026/12/13 18:42:10 INF [HLS] [muxer utv_2bb6bdb913c7] destroyed: no one is publishing to path 'utv_2bb6bdb913c7'\nDec 13 18:42:10 ultratv mediamtx[475]: 2026/12/13 18:42:10 INF [RTSP] [conn 127.0.0.1:43898] opened\nDec 13 18:42:10 ultratv mediamtx[475]: 2026/12/13 18:42:10 INF [RTSP] [session e54779d9] created by 127.0.0.1:43898\nDec 13 18:42:10 ultratv mediamtx[475]: 2026/12/13 18:42:10 INF [RTSP] [session e54779d9] is publishing to path 'utv_2bb6bdb913c7', 2 tracks (H264, MPEG-4 Audio)\nDec 13 18:42:12 ultratv mediamtx[475]: 2026/12/13 18:42:12 INF [HLS] [muxer utv_2bb6bdb913c7] created (requested by 154.242.21.65:58683)\nDec 13 18:42:12 ultratv mediamtx[475]: 2026/12/13 18:42:12 INF [HLS] [muxer utv_2bb6bdb913c7] is converting into HLS, 2 tracks (H264, MPEG-4 Audio)\n",
   "shell_out_id": "1797107192049"
 }
