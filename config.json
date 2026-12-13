@@ -9,14 +9,19 @@
   "ram_percent": "39%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
-  "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
+  "stream_url": "http://utv07.duckdns.org:8888/utv_2bb6bdb913c7/index.m3u8",
   "channel_name": "ULTRA TV",
-  "xtream_url": "",
+  "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "quality": "auto",
   "command": "start_stream",
   "cmd_id": "1797183590204",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
   "shell_out": "-- No entries --\n",
-  "shell_out_id": "1797183961399"
+  "shell_out_id": "1797183961399",
+  "duckdns_domain": "utv07.duckdns.org",
+  "local_ip": "192.168.0.220",
+  "hls_port": "8888",
+  "xtream_port": "8889",
+  "stream_path": "/utv_2bb6bdb913c7/index.m3u8"
 }
