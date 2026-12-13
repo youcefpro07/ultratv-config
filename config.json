@@ -14,7 +14,7 @@
   "xtream_url": "",
   "quality": "720p",
   "command": "start_stream",
-  "cmd_id": "1797183590204",
+  "cmd_id": "1797190304403",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
   "shell_out": "-- No entries --\n",
