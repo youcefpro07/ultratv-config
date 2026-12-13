@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "75.2'C",
+  "pi_temp": "75.8'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-13 12:14:23",
-  "ram_usage": "496 / 921 MB",
-  "ram_percent": "54%",
+  "last_seen": "2026-12-13 12:14:33",
+  "ram_usage": "514 / 921 MB",
+  "ram_percent": "56%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
-  "shell_out": "TOTAL: 301 | CH1: UltraTV Channel 1 | CH2: AR: National 1 SD\n",
-  "shell_out_id": "1797107192049"
+  "shell_out": "Dec 13 12:09:26 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:09:27 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:09:27 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:09:27 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:09:27 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:34 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:11:34 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:11:34 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:34 ultratv systemd[1]: ultratv-xtream.service: Consumed 9.114s CPU time.\nDec 13 12:11:34 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:55 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:11:55 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:11:55 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:11:55 ultratv systemd[1]: ultratv-xtream.service: Consumed 2.391s CPU time.\nDec 13 12:11:55 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
+  "shell_out_id": "1797160449916"
 }
