@@ -9,7 +9,7 @@
   "ram_percent": "33%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
-  "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
+  "stream_url": "http://utv07.duckdns.org:8888/utv_2bb6bdb913c7/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "",
   "quality": "auto",
@@ -18,5 +18,10 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
   "shell_out": "Dec 13 16:03:11 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 16:03:11 ultratv python3[26324]: Traceback (most recent call last):\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/local/bin/ultratv-xtream.py\", line 394, in <module>\nDec 13 16:03:11 ultratv python3[26324]:     srv = ThreadingHTTPServer((\"0.0.0.0\", XTREAM_PORT), H)\nDec 13 16:03:11 ultratv python3[26324]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/socketserver.py\", line 456, in __init__\nDec 13 16:03:11 ultratv python3[26324]:     self.server_bind()\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/http/server.py\", line 136, in server_bind\nDec 13 16:03:11 ultratv python3[26324]:     socketserver.TCPServer.server_bind(self)\nDec 13 16:03:11 ultratv python3[26324]:   File \"/usr/lib/python3.11/socketserver.py\", line 472, in server_bind\nDec 13 16:03:11 ultratv python3[26324]:     self.socket.bind(self.server_address)\nDec 13 16:03:11 ultratv python3[26324]: OSError: [Errno 98] Address already in use\nDec 13 16:03:13 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 13 16:03:13 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\nDec 13 16:03:13 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "1797107192049"
+  "shell_out_id": "1797107192049",
+  "duckdns_domain": "utv07.duckdns.org",
+  "local_ip": "192.168.0.220",
+  "hls_port": "8888",
+  "xtream_port": "8889",
+  "stream_path": "/utv_2bb6bdb913c7/index.m3u8"
 }
