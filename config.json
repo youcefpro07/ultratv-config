@@ -1,10 +1,10 @@
 {
   "status": "online",
   "stream_active": "active",
-  "stream_quality": "HD",
-  "pi_temp": "48.3'C",
+  "stream_quality": "SD",
+  "pi_temp": "49.4'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-13 20:41:00",
+  "last_seen": "2026-12-13 20:41:20",
   "ram_usage": "229 / 921 MB",
   "ram_percent": "25%",
   "ram_freq": "500 MHz",
