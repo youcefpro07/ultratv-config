@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "76.3'C",
+  "pi_temp": "75.2'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-13 12:38:06",
-  "ram_usage": "602 / 921 MB",
+  "last_seen": "2026-12-13 12:38:14",
+  "ram_usage": "601 / 921 MB",
   "ram_percent": "65%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
@@ -18,5 +18,5 @@
   "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
   "shell_id": "1797107192049",
   "shell_out": "Dec 13 12:34:30 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:34:30 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:34:30 ultratv python3[31762]:   File \"/usr/local/bin/ultratv-xtream.py\", line 288\nDec 13 12:34:30 ultratv python3[31762]:     body = json.dumps(get_system_status_payload(), ensure_ascii=False).encode(\"utf-8\")\nDec 13 12:34:30 ultratv python3[31762]:     ^\nDec 13 12:34:30 ultratv python3[31762]: IndentationError: expected an indented block after 'if' statement on line 287\nDec 13 12:34:30 ultratv systemd[1]: ultratv-xtream.service: Main process exited, code=exited, status=1/FAILURE\nDec 13 12:34:30 ultratv systemd[1]: ultratv-xtream.service: Failed with result 'exit-code'.\nDec 13 12:34:31 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:34:31 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:36:44 ultratv systemd[1]: Stopping ultratv-xtream.service - UltraTV Xtream & Client Auth Service...\nDec 13 12:36:44 ultratv systemd[1]: ultratv-xtream.service: Deactivated successfully.\nDec 13 12:36:44 ultratv systemd[1]: Stopped ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\nDec 13 12:36:44 ultratv systemd[1]: ultratv-xtream.service: Consumed 1.550s CPU time.\nDec 13 12:36:44 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "1797161869421"
+  "shell_out_id": "1797107192049"
 }
