@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "SD",
-  "pi_temp": "72.0'C",
+  "pi_temp": "72.5'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-13 11:43:38",
-  "ram_usage": "272 / 921 MB",
-  "ram_percent": "30%",
+  "last_seen": "2026-12-13 11:43:53",
+  "ram_usage": "233 / 921 MB",
+  "ram_percent": "25%",
   "ram_freq": "450 MHz",
   "ram_speed": "900 MT/s",
   "stream_url": "http://154.242.21.65:8888/utv_2bb6bdb913c7/index.m3u8",
@@ -15,8 +15,8 @@
   "quality": "auto",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1797158628945",
-  "shell_out": "Dec 12 21:43:29 ultratv systemd[1]: Started ultratv-xtream.service - UltraTV Xtream & Client Auth Service.\n",
-  "shell_out_id": "1797107192049"
+  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
+  "shell_id": "1797107192049",
+  "shell_out": "Dec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2138d40] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2154960] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2177730] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2197230] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x21b6830] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2138d40] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2150c70] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2174070] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2193e40] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x21b3440] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2138d40] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x214d700] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2174370] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x2193e40] deprecated pixel format used, make sure you did set range correctly\nDec 13 11:43:07 ultratv ffmpeg[22715]: [swscaler @ 0x212f2b0] [swscaler @ 0x21b3440] deprecated pixel format used, make sure you did set range correctly\n",
+  "shell_out_id": "1797158624962"
 }
