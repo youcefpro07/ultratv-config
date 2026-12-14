@@ -15,8 +15,8 @@
   "quality": "480p",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
+  "shell_id": "1797263134059",
   "shell_out": "",
   "shell_out_id": ""
 }
