@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "LOW",
-  "pi_temp": "44.0'C",
+  "pi_temp": "44.5'C",
   "pi_voltage": "0x50000",
-  "last_seen": "2026-12-14 11:37:44",
-  "ram_usage": "236 / 921 MB",
+  "last_seen": "2026-12-14 11:37:58",
+  "ram_usage": "235 / 921 MB",
   "ram_percent": "26%",
   "ram_freq": "500 MHz",
   "ram_speed": "1000 MT/s",
@@ -18,6 +18,5 @@
   "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
   "shell_id": "1797242625435",
   "shell_out": "-- No entries --\n",
-  "shell_out_id": "1797107192049",
-  "active_clients": []
+  "shell_out_id": "1797107192049"
 }
