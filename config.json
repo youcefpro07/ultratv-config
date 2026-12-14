@@ -15,8 +15,8 @@
   "quality": "360p",
   "command": "reboot_pi",
   "cmd_id": "1797272384872",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
+  "shell_id": "1797272393099",
   "shell_out": "",
   "shell_out_id": ""
 }
