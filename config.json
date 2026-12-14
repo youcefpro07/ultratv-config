@@ -16,7 +16,7 @@
   "command": "start_stream",
   "cmd_id": "1797183590204",
   "shell_cmd": "systemctl is-active hdmi-stream.service mediamtx.service stream-manager.service ultratv.service && ps -C ffmpeg -o pid,%cpu,%mem,etime",
-  "shell_id": "1797246625553",
+  "shell_id": "1797246630741",
   "shell_out": "-- No entries --\n",
   "shell_out_id": "1797107192049"
 }
