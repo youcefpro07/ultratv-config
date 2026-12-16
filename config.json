@@ -2,11 +2,11 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "LOW",
-  "pi_temp": "41.9'C",
+  "pi_temp": "40.8'C",
   "pi_voltage": "0x0",
   "last_seen": "2026-12-16 12:28:02",
-  "ram_usage": "245 / 921 MB",
-  "ram_percent": "27%",
+  "ram_usage": "149 / 921 MB",
+  "ram_percent": "16%",
   "ram_freq": "500 MHz",
   "ram_speed": "1000 MT/s",
   "stream_url": "http://154.242.12.117:8888/utv_2bb6bdb913c7/stream.ts",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
   "shell_id": "1797417141335",
-  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       247Mi       314Mi       5.2Mi       415Mi       673Mi\nSwap:          511Mi          0B       511Mi\n 11:52:18 up 16 min,  2 users,  load average: 4.96, 4.79, 3.31\ntemp=47.2'C\n",
+  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       145Mi       674Mi       3.3Mi       155Mi       776Mi\nSwap:          511Mi          0B       511Mi\n 12:28:01 up 0 min,  0 user,  load average: 1.86, 0.41, 0.13\ntemp=39.7'C\n",
   "shell_out_id": "1797417141335"
 }
