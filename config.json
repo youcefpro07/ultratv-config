@@ -15,8 +15,8 @@
   "quality": "360p",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1797417141335",
+  "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
+  "shell_id": "1797418707267",
   "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       247Mi       314Mi       5.2Mi       415Mi       673Mi\nSwap:          511Mi          0B       511Mi\n 11:52:18 up 16 min,  2 users,  load average: 4.96, 4.79, 3.31\ntemp=47.2'C\n",
   "shell_out_id": "1797417141335"
 }
