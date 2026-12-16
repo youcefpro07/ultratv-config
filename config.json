@@ -2,10 +2,10 @@
   "status": "online",
   "stream_active": "active",
   "stream_quality": "HD",
-  "pi_temp": "47.2'C",
+  "pi_temp": "46.2'C",
   "pi_voltage": "0x0",
-  "last_seen": "2026-12-16 11:52:04",
-  "ram_usage": "248 / 921 MB",
+  "last_seen": "2026-12-16 11:52:18",
+  "ram_usage": "247 / 921 MB",
   "ram_percent": "27%",
   "ram_freq": "500 MHz",
   "ram_speed": "1000 MT/s",
@@ -17,6 +17,6 @@
   "cmd_id": "",
   "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
   "shell_id": "1797417141335",
-  "shell_out": "",
-  "shell_out_id": ""
+  "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       247Mi       314Mi       5.2Mi       415Mi       673Mi\nSwap:          511Mi          0B       511Mi\n 11:52:18 up 16 min,  2 users,  load average: 4.96, 4.79, 3.31\ntemp=47.2'C\n",
+  "shell_out_id": "1797417141335"
 }
