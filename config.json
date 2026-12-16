@@ -15,8 +15,8 @@
   "quality": "360p",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "",
-  "shell_id": "",
+  "shell_cmd": "journalctl -u ultratv-xtream.service -n 15 --no-pager",
+  "shell_id": "1797416676050",
   "shell_out": "",
   "shell_out_id": ""
 }
