@@ -9,7 +9,7 @@
   "ram_percent": "27%",
   "ram_freq": "500 MHz",
   "ram_speed": "1000 MT/s",
-  "stream_url": "http://154.242.12.117:8888/utv_2bb6bdb913c7/stream.ts",
+  "stream_url": "http://utv07.duckdns.org:8890/utv_2bb6bdb913c7/index.m3u8",
   "channel_name": "ULTRA TV",
   "xtream_url": "http://1234.mmsto.xyz:80/get.php?username=37851464135269&password=37851464135269&type=m3u_plus&output=ts",
   "quality": "360p",
@@ -18,5 +18,10 @@
   "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
   "shell_id": "1797417141335",
   "shell_out": "               total        used        free      shared  buff/cache   available\nMem:           921Mi       145Mi       674Mi       3.3Mi       155Mi       776Mi\nSwap:          511Mi          0B       511Mi\n 12:28:01 up 0 min,  0 user,  load average: 1.86, 0.41, 0.13\ntemp=39.7'C\n",
-  "shell_out_id": "1797417141335"
+  "shell_out_id": "1797417141335",
+  "duckdns_domain": "utv07.duckdns.org",
+  "local_ip": "192.168.0.227",
+  "hls_port": "8890",
+  "xtream_port": "8889",
+  "stream_path": "/utv_2bb6bdb913c7/index.m3u8"
 }
