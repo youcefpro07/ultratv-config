@@ -15,8 +15,8 @@
   "quality": "360p",
   "command": "",
   "cmd_id": "",
-  "shell_cmd": "free -h && uptime && vcgencmd measure_temp",
-  "shell_id": "1797417141335",
+  "shell_cmd": "journalctl -u mediamtx.service -n 15 --no-pager",
+  "shell_id": "1797418250646",
   "shell_out": "",
   "shell_out_id": ""
 }
